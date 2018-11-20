@@ -1,0 +1,34 @@
+## By raspi-config command
+The screen interface of Raspi-config command depend on it release version.
+
+### RASPBIAN STRETCH 2018-06-27 Release:
+![](https://github.com/UedaTakeyuki/mh-z19/blob/master/pic/ss.2018-11-20.10.49.14.png?raw=true)
+![](https://github.com/UedaTakeyuki/mh-z19/blob/master/pic/ss.2018-11-20.10.49.28.png?raw=true)
+![](https://github.com/UedaTakeyuki/mh-z19/blob/master/pic/ss.2018-11-20.10.49.40.png?raw=true)
+![](https://github.com/UedaTakeyuki/mh-z19/blob/master/pic/ss.2018-11-20.10.49.50.png?raw=true)
+![](https://github.com/UedaTakeyuki/mh-z19/blob/master/pic/ss.2018-11-20.10.49.59.png?raw=true)
+![](https://github.com/UedaTakeyuki/mh-z19/blob/master/pic/ss.2018-11-20.10.50.06.png?raw=true)
+![](https://github.com/UedaTakeyuki/mh-z19/blob/master/pic/ss.2018-11-20.10.50.22.png?raw=true)
+## By editing /boot/config.txt file
+
+Add the line ***enable_uart=1*** to the end of /boot/config.txt file as follows:
+
+```bash:
+
+# Uncomment this to enable the lirc-rpi module
+#dtoverlay=lirc-rpi
+
+# Additional overlays and parameters are documented /boot/overlays/README
+
+# Enable audio (loads snd_bcm2835)
+dtparam=audio=on
+
+# ↓↓↓↓↓ Add this line ↓↓↓↓↓
+enable_uart=1
+``` 
+
+Then, reboot to enable this setting as follows:
+
+```bash:
+sudo reboot
+```
