@@ -34,6 +34,7 @@ sudo reboot
 ```
 
 Following shell script add the line to end of /boot/config.txt file and ask "Would you like to reboot now?".
+Actually, this is bottom half of [setup.sh](https://github.com/UedaTakeyuki/mh-z19/blob/master/setup.sh) script.
 
 ```bash:
 sudo sed -i "s/^enable_uart=.*/enable_uart=1/" /boot/config.txt
