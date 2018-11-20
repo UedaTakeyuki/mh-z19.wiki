@@ -32,3 +32,15 @@ Then, reboot to enable this setting as follows:
 ```bash:
 sudo reboot
 ```
+
+Following shell script add the line to end of /boot/config.txt file and ask "Would you like to reboot now?".
+
+```bash:
+sudo sed -i "s/^enable_uart=.*/enable_uart=1/" /boot/config.txt
+read -p "Would you like to reboot now?  (y/n) :" YN
+if [ "${YN}" = "y" ]; then
+  sudo reboot
+else
+  exit 1;
+fi
+```
