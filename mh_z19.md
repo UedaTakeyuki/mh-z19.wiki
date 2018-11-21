@@ -6,6 +6,10 @@ Read CO2 concentration from mh-z19 sensor
 ```
 pip install mh-z19
 ```
+## installs
+[![Downloads](https://pepy.tech/badge/mh-z19)](https://pepy.tech/project/mh-z19)
+[![Downloads](https://pepy.tech/badge/mh-z19/month)](https://pepy.tech/project/mh-z19)
+[![Downloads](https://pepy.tech/badge/mh-z19/week)](https://pepy.tech/project/mh-z19)
 
 ## how to use
 Use as python script.
