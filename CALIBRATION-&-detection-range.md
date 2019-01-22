@@ -2,15 +2,17 @@
 I'm afraid following functions are not tested due to lack of necessary devices and apparatus for test.
 I'll really appreciate if some kindly person who has necessary stuffs try following functions and tell me the result as a [issue report](https://github.com/UedaTakeyuki/mh-z19/issues), thank you!
 
-# Usage
-```python2:
+# Usage as command
+Both Python2 & Python3 are supported.
+
+```bash:
 pi@raspberrypi:~ $ python -m mh_z19 -h
 usage: __main__.py [-h] [--abc_on | --abc_off]
                    [--span_point_calibration SPAN_POINT_CALIBRATION]
                    [--zero_point_calibration] [--detection_range_5000]
                    [--detection_range_2000]
 
-return CO2 concentration as object as {'co2': 416}
+return CO2 concentration as object as {"co2": 416}
 
 optional arguments:
   -h, --help            show this help message and exit
@@ -25,6 +27,14 @@ optional arguments:
   --detection_range_2000
                         Set detection range as 2000
 ```
+
+Without option, mh_z19 measure CO2 concentration and return as JSON string.
+When one of the above options are specified, measurement doesn't take place, instead just take place a setting about **calibration** or **range** acordingly.
+Just one option is abailable, it will be failed if multi option is set.
+
+# Use as python module.
+
+Following functions are available:
 
 ## abc_on()
 The command 0x79 **ON/OFF Auto Calibration** on the Software Section on the [DataSheet](https://www.winsen-sensor.com/d/files/infrared-gas-sensor/mh-z19b-co2-ver1_0.pdf).
