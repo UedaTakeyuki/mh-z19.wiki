@@ -11,6 +11,7 @@ This feature could work fine in case the CO2 concentration value of open air is 
 But as it is,
 
 * First of all, 
+![](https://www.data.jma.go.jp/ghg/data/kanshi/co2map/pcone/201613_01_01.gif)
 
 * The CO2 concentration value of open air is sensitive to the effect of **activities of the plants**, seasonally it **get lower in summer** due to vigorous plants photosynthesis and **getting higher in winter**.
 
