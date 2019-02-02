@@ -8,3 +8,4 @@ According to [data sheet](https://www.winsen-sensor.com/d/files/infrared-gas-sen
 In case using this module in the closing room, the CO2 concentration value can be over 1000ppm. ABC logic might be cause in these room.
 
 # How to stop ABC functionality with this library.
+
