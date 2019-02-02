@@ -1,6 +1,6 @@
-# Abstruct
+# Automatic Baseline Correction (ABC) on MH-Z19
 
-About "B" model of MH-Z19, according to [data sheet](https://www.winsen-sensor.com/d/files/infrared-gas-sensor/mh-z19b-co2-ver1_0.pdf), has  **ABC**(Atutomatic Baseline Correction) as follows:
+According to [data sheet](https://www.winsen-sensor.com/d/files/infrared-gas-sensor/mh-z19b-co2-ver1_0.pdf), the model "B" of MH-Z19 sensor module has  **ABC**(Atutomatic Baseline Correction) as follows:
 
 * Automatically calibrate as 400ppm in every 24 hours.
 * This feature set **ON** before delivery.
@@ -9,6 +9,8 @@ About "B" model of MH-Z19, according to [data sheet](https://www.winsen-sensor.c
 
 This feature could work fine in case the CO2 concentration value of open air is stably 400ppm.
 But as it is,
+
+* First of all, 
 
 * The CO2 concentration value of open air is sensitive to the effect of **activities of the plants**, seasonally it **get lower in summer** due to vigorous plants photosynthesis and **getting higher in winter**.
 
