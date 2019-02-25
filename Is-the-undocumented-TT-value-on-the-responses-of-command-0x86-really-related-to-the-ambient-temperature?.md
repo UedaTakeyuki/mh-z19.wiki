@@ -9,7 +9,7 @@ The principal of measuring CO2 concentration is called **NDIR(Nondispersive Infr
 
 # The random mismatch between TT value and other thermal sensor value.
 The observed mismatch are random. [document1](https://revspace.nl/MHZ19#Command_0x86_.28read_concentration.29) suggest that
-"TT is the temperature in degrees Celcius, plus 40", but [rzarajczyk](https://github.com/rzarajczyk) reported this conversion value shows 29-30℃ in the room where actual temperature is 22℃. Despite, in my observation, it shows 21℃ even room temperature measured by dht22 shows 24℃ (In fact, the room was something like that at that time).
+"TT is the temperature in degrees Celcius, plus 40", but [rzarajczyk](https://github.com/rzarajczyk) reported this conversion value shows 29-30℃ in the room where actual temperature is 22℃. Despite, in my observation, it shows 21℃ even room temperature measured by dht22 shows 24℃ (In fact, the room was something like the latter at that time).
 
 # references
 1. [document1](https://revspace.nl/MHZ19#Command_0x86_.28read_concentration.29) Rev Space by Bertrik Sikken
