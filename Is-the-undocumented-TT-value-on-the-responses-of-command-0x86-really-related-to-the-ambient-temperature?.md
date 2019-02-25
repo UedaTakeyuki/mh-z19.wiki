@@ -12,6 +12,9 @@ The observed mismatch are random. [document1](https://revspace.nl/MHZ19#Command_
 "TT is the temperature in degrees Celcius, plus 40". But [rzarajczyk](https://github.com/rzarajczyk) reported this conversion value shows **higher value than real room temperature** as 29-30℃ where actual temperature is 22℃. 
 Despite, in my observation, it shows **lower value than real room temperature** as 21℃ even the temperature measured by dht22 shows 24℃ (In fact, the room was something like the latter at that time).
 
+# Conclusion
+I guess that the **TT** value might may **NOT** be related to the **ambient temperature**, but might be the thermal sensor value near the infrared heater for measuring CO2 concentration.
+
 # references
 1. [document1](https://revspace.nl/MHZ19#Command_0x86_.28read_concentration.29) Rev Space by Bertrik Sikken
 2. [document2](https://www.analog.com/en/analog-dialogue/articles/complete-gas-sensor-circuit-using-nondispersive-infrared.html): Complete Gas Sensor Circuit Using Nondispersive Infrared (NDIR) by Robert Lee and Walt Kester
