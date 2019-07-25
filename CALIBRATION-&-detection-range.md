@@ -47,7 +47,7 @@ This function set ABC as **OFF**.
 ## span_point_calibration(span)
 The command 0x88 **Calibrate Span Point (SPAN)** on the Software Section on the [DataSheet](https://www.winsen-sensor.com/d/files/infrared-gas-sensor/mh-z19b-co2-ver1_0.pdf).
 
-## xero_point_calibration()
+## zero_point_calibration()
 The command 0x87 **Calibrate Span Point (ZERO)** on the Software Section on the [DataSheet](https://www.winsen-sensor.com/d/files/infrared-gas-sensor/mh-z19b-co2-ver1_0.pdf).
 
 ## detection_range_5000()
