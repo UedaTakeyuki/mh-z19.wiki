@@ -45,3 +45,11 @@ else
   exit 1;
 fi
 ```
+
+## The side effect difference.
+As reported [issue #13](https://github.com/UedaTakeyuki/mh-z19/issues/13) by [joshuajon](https://github.com/joshuajon), above 2 methods have a different side effect for permissions of opened serial ports as follows:
+
+- **By raspi-config command**: The serial ports are opened with permission ```crw-rw-rw- 1 root dialout``` 
+- **By editing /boot/config.txt file**: The serial ports are opened with permission ```crw--w---- 1 root tty```
+
+So, if you would use it without **root** permission, the former might be comfortable.
