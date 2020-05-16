@@ -8,3 +8,5 @@ The device file for uart which mh_z19 is connected is a symbolic link. You can c
 pi@raspberrypi:~/mh-z19 $ ls -la /dev/serial0
 lrwxrwxrwx 1 root root 7 May 16 20:24 /dev/serial0 -> ttyAMA0
 ```
+
+In the above example, the link source is **/dev/ttyAMA0**
