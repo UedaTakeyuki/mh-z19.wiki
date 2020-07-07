@@ -7,21 +7,32 @@ Both Python2 & Python3 are supported.
 
 ```bash:
 pi@raspberrypi:~ $ python -m mh_z19 -h
-usage: __main__.py [-h] [--abc_on | --abc_off]
+usage: __main__.py [-h] [--serial_device SERIAL_DEVICE]
+                   [--serial_console_untouched]
+                   [--version | --all | --abc_on | --abc_off]
                    [--span_point_calibration SPAN_POINT_CALIBRATION]
-                   [--zero_point_calibration] [--detection_range_5000]
-                   [--detection_range_2000]
+                   [--zero_point_calibration] [--detection_range_10000]
+                   [--detection_range_5000] [--detection_range_2000]
 
-return CO2 concentration as object as {"co2": 416}
+return CO2 concentration as object as {'co2': 416}
 
 optional arguments:
   -h, --help            show this help message and exit
+  --serial_device SERIAL_DEVICE
+                        Use this serial device file
+  --serial_console_untouched
+                        Don't close/reopen serial console before/after sensor
+                        reading
+  --version             show version
+  --all                 return all (co2, temperature, TT, SS and UhUl) as json
   --abc_on              Set ABC functionality on model B as ON.
   --abc_off             Set ABC functionality on model B as OFF.
   --span_point_calibration SPAN_POINT_CALIBRATION
                         Call calibration function with SPAN point
   --zero_point_calibration
                         Call calibration function with ZERO point
+  --detection_range_10000
+                        Set detection range as 10000
   --detection_range_5000
                         Set detection range as 5000
   --detection_range_2000
