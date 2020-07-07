@@ -61,6 +61,10 @@ The command 0x88 **Calibrate Span Point (SPAN)** on the Software Section on the 
 ## zero_point_calibration()
 The command 0x87 **Calibrate Span Point (ZERO)** on the Software Section on the [DataSheet](https://www.winsen-sensor.com/d/files/MH-Z19B.pdf).
 
+## detection_range_10000()
+The command 0x99 **Detection range setting** on the Software Section on the [DataSheet](https://www.winsen-sensor.com/d/files/MH-Z19B.pdf).
+This function set range as 10000.
+
 ## detection_range_5000()
 The command 0x99 **Detection range setting** on the Software Section on the [DataSheet](https://www.winsen-sensor.com/d/files/MH-Z19B.pdf).
 This function set range as 5000.
