@@ -95,3 +95,5 @@ pi@raspberrypi:~/mh-z19 $ gpio readall
 ```
 
 # How to use from your application.
+
+# PWM pro & cons
