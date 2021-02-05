@@ -5,9 +5,11 @@ According to the [data sheet](https://www.winsen-sensor.com/d/files/MH-Z19B.pdf)
 
 1. 
 
+<pre>
  <---------------------- 1002ms --------------------------------------------------------------->
  2ms high-level of Cycle start mark and following N (500 or less) 2ms high-levels
 _|¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯|_________
+</pre>
 
 # Cabling
 Connect with 3 wires as follows:
