@@ -119,3 +119,10 @@ def read_from_pwm(gpio=12, range=5000):
 ```
 
 # PWM pro & cons
+## pro
+- Only 3 cables are required, despite four lines are necessary by the serial protocol.
+- No need for root privileges.
+
+## cons
+- Slow, in about 1 second necessary to get data.
+- Low resolution 
