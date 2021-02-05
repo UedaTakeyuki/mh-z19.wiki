@@ -13,7 +13,7 @@ _|¯|¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯�
  2ms                                                                                              2ms
 ```
 
-The number of 2ms high-level signal (not include start mark) is in a range of 0 - 500.
+With **N** as the number of 2ms high-level signal (not include start mark) is in a range of 0 - 500.
 
 2. The number of the 2ms high-level indicate co2 concentration as follows:
 
