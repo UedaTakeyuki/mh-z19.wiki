@@ -112,4 +112,10 @@ Type "help", "copyright", "credits" or "license" for more information.
 >>> 
 ```
 
+The function is defined as follows:
+
+```python:
+def read_from_pwm(gpio=12, range=5000):
+```
+
 # PWM pro & cons
