@@ -7,9 +7,9 @@ According to the [data sheet](https://www.winsen-sensor.com/d/files/MH-Z19B.pdf)
 The signal is started with a 2 millisecond high-level of Cycle start mark, and following high levels duration which is 500 or fewer times of 2millisecond, then following the low-level signals until 1000 millisecond from the end of Cycle start mark, then following 2millisecond low level. Illustrated as follows:
 
 ```
-   <---------------------- 1000ms ---------------------------------------------------------------><-->Next cycle
+ <-><---------------------- 1000ms ---------------------------------------------------------------><->Next cycle
  2ms high-level of Cycle start mark and following N (500 or less) 2ms high-levels                 2ms low-level of Cycle end mark  
-_|¯|¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯|_________ __ _|¯| 
+_|¯|¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯|_________ __ |¯| 
  2ms                                                                                              2ms
 ```
 
