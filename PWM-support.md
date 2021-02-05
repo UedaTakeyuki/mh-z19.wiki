@@ -45,7 +45,7 @@ python -m mh_z19 --pwm --pwm_gpio 12 --pwm_range 2000
 {'co2': 220}
 ```
 
-3. Return timeout error if specified gpio pin can't catch any PWM signal (might have a problem about cabling, or sensor)
+3. Return timeout error as following in case can't catch any PWM signal.
 ```
 pi@raspberrypi:~/mh-z19 $ python -m mh_z19 --pwm --pwm_gpio 13
 Traceback (most recent call last):
@@ -59,6 +59,8 @@ Traceback (most recent call last):
     raise GPIO_Edge_Timeout("gpio {} edge timeout".format(gpio))
 __main__.GPIO_Edge_Timeout: gpio 13 edge timeout
 ```
+
+The possible cause of the above timeout is cabling problem including the wrong pin specification, or a physical problem of the sensor module.
 
 4. The gpio pin number is specified by the **BCM** system. For example, the pin **GPIO 12** is specified as the 5th pin from the bottom right to top.
 
