@@ -7,7 +7,7 @@ Connect with 3 wires as follows:
 | ---- | ---- |
 |  5V  |  Vin  |
 |  GND  |  GND  |
-| Any gpio| PWM|
+| Any gpio(12 recommended)| PWM|
 
 # How to use as command.
 # How to use from your application.
