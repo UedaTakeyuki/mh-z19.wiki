@@ -3,13 +3,12 @@ PWM is supported at version 3.0.0 and later.
 # Basic Idea
 According to the [data sheet](https://www.winsen-sensor.com/d/files/MH-Z19B.pdf), the MH_Z19 sensor module periodically provide a CO2 concentration value in the manner they called "PWM" as follows:
 
-1. 
-
+```
    <---------------------- 1000ms --------------------------------------------------------------->  
  2ms high-level of Cycle start mark and following N (500 or less) 2ms high-levels                 2ms low-level of Cycle end mark  
 _|¯|¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯|_________ __  
  2ms                                                                                              2ms
-
+```
 
 # Cabling
 Connect with 3 wires as follows:
