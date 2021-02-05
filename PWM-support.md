@@ -95,5 +95,21 @@ pi@raspberrypi:~/mh-z19 $ gpio readall
 ```
 
 # How to use from your application.
+Import **mh_z19** and call **read_from_pwm** as follows:
+
+```
+pi@raspberrypi:~/mh-z19 $ python
+Python 2.7.16 (default, Oct 10 2019, 22:02:15) 
+[GCC 8.3.0] on linux2
+Type "help", "copyright", "credits" or "license" for more information.
+>>> import mh_z19
+>>> mh_z19.read_from_pwm()
+{'co2': 620}
+>>> mh_z19.read_from_pwm(range=2000)
+{'co2': 244}
+>>> mh_z19.read_from_pwm(gpio=12, range=2000)
+{'co2': 244}
+>>> 
+```
 
 # PWM pro & cons
