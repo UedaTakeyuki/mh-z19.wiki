@@ -126,5 +126,5 @@ def read_from_pwm(gpio=12, range=5000):
   - Can run **without root privilege** without any settings.
 
 ## cons
-- Slow, in about 1 second necessary to get data.
-- Low resolution 
+- **Slow**, in about 1 second necessary to get data.
+- **Low resolution** 
