@@ -6,7 +6,7 @@ pip install mh_z19
 
 import mh_z19
 
-# Measure Functions
+# 1. Measure Functions
 
 ## read([serial_console_untouched=False](https://github.com/UedaTakeyuki/mh-z19/wiki/module#serial_console_untouched))
 Read CO2 concentration and return as following json string:
@@ -29,7 +29,7 @@ range: The range value to pass to the sensor module. The default vaule is 5000.
 Compute the ***Checksum*** for the array of int value and return as packed value for ***unsigned char***
 - [code]()
 
-# CALIBRATION & detection range functions
+# 2. CALIBRATION & detection range functions
 I'm afraid the following functions are not tested due to the lack of necessary devices and apparatus for the test.
 I'll really appreciate it if some kind person who has the necessary stuff tries following functions and tell me the result as a [issue report](https://github.com/UedaTakeyuki/mh-z19/issues), thank you!
 
@@ -66,7 +66,7 @@ The command 0x99 **Detection range setting** on the Software Section on the [Dat
 This function set range as 2000.
 - [code](https://github.com/UedaTakeyuki/mh-z19/blob/master/pypi/mh_z19/__init__.py#L193)
 
-# serial_console_untouched
+# 3. parameter ``serial_console_untouched`` for the functions using serial port
 In default, the default serial port on the Raspberry Pi is occupied by the **serial console** for debugging. To send commands to sensor module via serial port, need to rent **serial port** from the serial console as **stop** serial console temporary during send command and read a response, then **reopen** serial console.  
 
 If you are using the serial port, or you've stopped the serial console by yourself, the temporal stopping of the serial console is meaningless or harmful in some cases. In these case, set this param as ``true``.
