@@ -20,10 +20,8 @@ Read CO2 consentration and undocumented other values.
 ## read_from_pwm(gpio=12, range=5000)
 Read CO2 value from **PWM** interface, not **Serial port**.
 ### params:
-#### gpio
-gpio pin number for reading. the numbering is by BCM system.
-#### range
-Range value to pass to sensor module.
+gpio: The gpio pin number for reading. the numbering is by BCM system. The default value is 12.
+range: The range value to pass to the sensor module. The default vaule is 5000.
 
 - [source code](https://github.com/UedaTakeyuki/mh-z19/blob/master/pypi/mh_z19/__init__.py#L203)
 
