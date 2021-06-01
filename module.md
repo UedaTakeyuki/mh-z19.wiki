@@ -8,12 +8,12 @@ import mh_z19
 
 # 1. Measure Functions
 
-## read([serial_console_untouched=False](https://github.com/UedaTakeyuki/mh-z19/wiki/module#serial_console_untouched))
+## read([serial_console_untouched=False](https://github.com/UedaTakeyuki/mh-z19/wiki/module#3-parameter-serial_console_untouched-for-the-functions-using-serial-port))
 Read CO2 concentration and return as following json string:
 {'co2': 583}
 - [code](https://github.com/UedaTakeyuki/mh-z19/blob/master/pypi/mh_z19/__init__.py#L82)
 
-## read_all([serial_console_untouched=False](https://github.com/UedaTakeyuki/mh-z19/wiki/module#serial_console_untouched))
+## read_all([serial_console_untouched=False](https://github.com/UedaTakeyuki/mh-z19/wiki/module#3-parameter-serial_console_untouched-for-the-functions-using-serial-port))
 Read CO2 consentration and undocumented other values.
 - [code](https://github.com/UedaTakeyuki/mh-z19/blob/master/pypi/mh_z19/__init__.py#L93)
 
@@ -33,35 +33,35 @@ Compute the ***Checksum*** for the array of int value and return as packed value
 I'm afraid the following functions are not tested due to the lack of necessary devices and apparatus for the test.
 I'll really appreciate it if some kind person who has the necessary stuff tries following functions and tell me the result as a [issue report](https://github.com/UedaTakeyuki/mh-z19/issues), thank you!
 
-## abc_on([serial_console_untouched=False](https://github.com/UedaTakeyuki/mh-z19/wiki/module#serial_console_untouched))
+## abc_on([serial_console_untouched=False](https://github.com/UedaTakeyuki/mh-z19/wiki/module#3-parameter-serial_console_untouched-for-the-functions-using-serial-port))
 The command 0x79 **ON/OFF Auto Calibration** on the Software Section on the [DataSheet](https://www.winsen-sensor.com/d/files/MH-Z19B.pdf).
 This function set ABC as **ON**.
 - [code](https://github.com/UedaTakeyuki/mh-z19/blob/master/pypi/mh_z19/__init__.py#L128)
 
-## abc_off([serial_console_untouched=False](https://github.com/UedaTakeyuki/mh-z19/wiki/module#serial_console_untouched))
+## abc_off([serial_console_untouched=False](https://github.com/UedaTakeyuki/mh-z19/wiki/module#3-parameter-serial_console_untouched-for-the-functions-using-serial-port))
 The command 0x79 **ON/OFF Auto Calibration** on the Software Section on the [DataSheet](https://www.winsen-sensor.com/d/files/MH-Z19B.pdf).
 This function set ABC as **OFF**.
 - [code](https://github.com/UedaTakeyuki/mh-z19/blob/master/pypi/mh_z19/__init__.py#L137)
 
-## span_point_calibration(span, [serial_console_untouched=False](https://github.com/UedaTakeyuki/mh-z19/wiki/module#serial_console_untouched))
+## span_point_calibration(span, [serial_console_untouched=False](https://github.com/UedaTakeyuki/mh-z19/wiki/module#3-parameter-serial_console_untouched-for-the-functions-using-serial-port))
 The command 0x88 **Calibrate Span Point (SPAN)** on the Software Section on the [DataSheet](https://www.winsen-sensor.com/d/files/MH-Z19B.pdf).
 - [code](https://github.com/UedaTakeyuki/mh-z19/blob/master/pypi/mh_z19/__init__.py#L146)
 
-## xero_point_calibration([serial_console_untouched=False](https://github.com/UedaTakeyuki/mh-z19/wiki/module#serial_console_untouched))
+## xero_point_calibration([serial_console_untouched=False](https://github.com/UedaTakeyuki/mh-z19/wiki/module#3-parameter-serial_console_untouched-for-the-functions-using-serial-port))
 The command 0x87 **Calibrate Span Point (ZERO)** on the Software Section on the [DataSheet](https://www.winsen-sensor.com/d/files/MH-Z19B.pdf).
 - [code](https://github.com/UedaTakeyuki/mh-z19/blob/master/pypi/mh_z19/__init__.py#L163)
 
-## detection_range_10000([serial_console_untouched=False](https://github.com/UedaTakeyuki/mh-z19/wiki/module#serial_console_untouched))
+## detection_range_10000([serial_console_untouched=False](https://github.com/UedaTakeyuki/mh-z19/wiki/module#3-parameter-serial_console_untouched-for-the-functions-using-serial-port))
 The command 0x99 **Detection range setting** on the Software Section on the [DataSheet](https://www.winsen-sensor.com/d/files/MH-Z19B.pdf).
 This function set range as 10000.
 - [code](https://github.com/UedaTakeyuki/mh-z19/blob/master/pypi/mh_z19/__init__.py#L173)
 
-## detection_range_5000([serial_console_untouched=False](https://github.com/UedaTakeyuki/mh-z19/wiki/module#serial_console_untouched))
+## detection_range_5000([serial_console_untouched=False](https://github.com/UedaTakeyuki/mh-z19/wiki/module#3-parameter-serial_console_untouched-for-the-functions-using-serial-port))
 The command 0x99 **Detection range setting** on the Software Section on the [DataSheet](https://www.winsen-sensor.com/d/files/MH-Z19B.pdf).
 This function set range as 5000.
 - [code](https://github.com/UedaTakeyuki/mh-z19/blob/master/pypi/mh_z19/__init__.py#L183)
 
-## detection_range_2000([serial_console_untouched=False](https://github.com/UedaTakeyuki/mh-z19/wiki/module#serial_console_untouched))
+## detection_range_2000([serial_console_untouched=False](https://github.com/UedaTakeyuki/mh-z19/wiki/module#3-parameter-serial_console_untouched-for-the-functions-using-serial-port))
 The command 0x99 **Detection range setting** on the Software Section on the [DataSheet](https://www.winsen-sensor.com/d/files/MH-Z19B.pdf).
 This function set range as 2000.
 - [code](https://github.com/UedaTakeyuki/mh-z19/blob/master/pypi/mh_z19/__init__.py#L193)
