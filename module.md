@@ -13,6 +13,8 @@ Read CO2 concentration and return as following json string:
 {'co2': 583}
 - [source code](https://github.com/UedaTakeyuki/mh-z19/blob/master/pypi/mh_z19/__init__.py#L82)
 
+## def read_all(serial_console_untouched=False):
+
 # Untested functions
 I'm afraid following functions are not tested due to lack of necessary devices and apparatus for test.
 I'll really appreciate if some kindly person who has necessary stuffs try following functions and tell me the result as a [issue report](https://github.com/UedaTakeyuki/mh-z19/issues), thank you!
