@@ -8,7 +8,7 @@ import mh_z19
 
 # Functions
 
-## read()
+## [read(serial_console_untouched=False):](https://github.com/UedaTakeyuki/mh-z19/blob/master/pypi/mh_z19/__init__.py#L82)
 Read CO2 concentration and return as following json string:
 {'co2': 583}
 
@@ -41,3 +41,9 @@ This function set range as 2000.
 
 ## checksum(array)
 Compute the ***Checksum*** for the array of int value and return as packed value for ***unsigned char***
+
+# serial_console_untouched
+In default, the default serial port on the Raspberry Pi is occupied by the **serial console** for debugging. To send commands to sensor module via serial port, need to rent **serial port** from the serial console as **stop** serial console temporary during send command and read a response, then **reopen** serial console.  
+
+If you are using the serial port, or you've stopped the serial console by yourself, the temporal stopping of the serial console is meaningless or harmful in some cases. In these case, set this param as ``true``.
+
