@@ -52,4 +52,4 @@ Just one option is abailable, it will be failed if multi option is set.
 
 # Use as python module.
 
-refer [module](https://github.com/UedaTakeyuki/mh-z19/wiki/module)
+refer [CALIBRATION & detection range](https://github.com/UedaTakeyuki/mh-z19/wiki/module#untested-functions)
