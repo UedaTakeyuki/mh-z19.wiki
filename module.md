@@ -8,10 +8,10 @@ import mh_z19
 
 # Functions
 
-## [read(serial_console_untouched=False):](https://github.com/UedaTakeyuki/mh-z19/blob/master/pypi/mh_z19/__init__.py#L82)
+## read([serial_console_untouched=False](https://github.com/UedaTakeyuki/mh-z19/blob/master/pypi/mh_z19/__init__.py#L82)):
 Read CO2 concentration and return as following json string:
 {'co2': 583}
-
+- [source code](https://github.com/UedaTakeyuki/mh-z19/blob/master/pypi/mh_z19/__init__.py#L82)
 
 # Untested functions
 I'm afraid following functions are not tested due to lack of necessary devices and apparatus for test.
