@@ -11,11 +11,11 @@ import mh_z19
 ## read([serial_console_untouched=False](https://github.com/UedaTakeyuki/mh-z19/wiki/module#serial_console_untouched))
 Read CO2 concentration and return as following json string:
 {'co2': 583}
-- [source code](https://github.com/UedaTakeyuki/mh-z19/blob/master/pypi/mh_z19/__init__.py#L82)
+- [code](https://github.com/UedaTakeyuki/mh-z19/blob/master/pypi/mh_z19/__init__.py#L82)
 
 ## read_all([serial_console_untouched=False](https://github.com/UedaTakeyuki/mh-z19/wiki/module#serial_console_untouched))
 Read CO2 consentration and undocumented other values.
-- [source code](https://github.com/UedaTakeyuki/mh-z19/blob/master/pypi/mh_z19/__init__.py#L93)
+- [code](https://github.com/UedaTakeyuki/mh-z19/blob/master/pypi/mh_z19/__init__.py#L93)
 
 ## read_from_pwm(gpio=12, range=5000)
 Read CO2 value from **PWM** interface, not **Serial port**.
@@ -23,20 +23,20 @@ Read CO2 value from **PWM** interface, not **Serial port**.
 gpio: The gpio pin number for reading. the numbering is by BCM system. The default value is 12.
 range: The range value to pass to the sensor module. The default vaule is 5000.
 
-- [source code](https://github.com/UedaTakeyuki/mh-z19/blob/master/pypi/mh_z19/__init__.py#L203)
+- [code](https://github.com/UedaTakeyuki/mh-z19/blob/master/pypi/mh_z19/__init__.py#L203)
 
 ## checksum(array)
 Compute the ***Checksum*** for the array of int value and return as packed value for ***unsigned char***
-- [source code]()
+- [code]()
 
 # Untested functions
-I'm afraid following functions are not tested due to lack of necessary devices and apparatus for test.
-I'll really appreciate if some kindly person who has necessary stuffs try following functions and tell me the result as a [issue report](https://github.com/UedaTakeyuki/mh-z19/issues), thank you!
+I'm afraid the following functions are not tested due to the lack of necessary devices and apparatus for the test.
+I'll really appreciate it if some kind person who has the necessary stuff tries following functions and tell me the result as a [issue report](https://github.com/UedaTakeyuki/mh-z19/issues), thank you!
 
 ## abc_on([serial_console_untouched=False](https://github.com/UedaTakeyuki/mh-z19/wiki/module#serial_console_untouched))
 The command 0x79 **ON/OFF Auto Calibration** on the Software Section on the [DataSheet](https://www.winsen-sensor.com/d/files/MH-Z19B.pdf).
 This function set ABC as **ON**.
-- [source code](https://github.com/UedaTakeyuki/mh-z19/blob/master/pypi/mh_z19/__init__.py#L128)
+- [code](https://github.com/UedaTakeyuki/mh-z19/blob/master/pypi/mh_z19/__init__.py#L128)
 
 ## abc_off([serial_console_untouched=False](https://github.com/UedaTakeyuki/mh-z19/wiki/module#serial_console_untouched))
 The command 0x79 **ON/OFF Auto Calibration** on the Software Section on the [DataSheet](https://www.winsen-sensor.com/d/files/MH-Z19B.pdf).
