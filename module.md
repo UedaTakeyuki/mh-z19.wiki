@@ -6,7 +6,7 @@ pip install mh_z19
 
 import mh_z19
 
-# Functions
+# Measure Functions
 
 ## read([serial_console_untouched=False](https://github.com/UedaTakeyuki/mh-z19/wiki/module#serial_console_untouched))
 Read CO2 concentration and return as following json string:
@@ -29,7 +29,7 @@ range: The range value to pass to the sensor module. The default vaule is 5000.
 Compute the ***Checksum*** for the array of int value and return as packed value for ***unsigned char***
 - [code]()
 
-# Untested functions
+# CALIBRATION & detection range functions
 I'm afraid the following functions are not tested due to the lack of necessary devices and apparatus for the test.
 I'll really appreciate it if some kind person who has the necessary stuff tries following functions and tell me the result as a [issue report](https://github.com/UedaTakeyuki/mh-z19/issues), thank you!
 
