@@ -47,7 +47,7 @@ This function set ABC as **OFF**.
 The command 0x88 **Calibrate Span Point (SPAN)** on the Software Section on the [DataSheet](https://www.winsen-sensor.com/d/files/MH-Z19B.pdf).
 - [code](https://github.com/UedaTakeyuki/mh-z19/blob/master/pypi/mh_z19/__init__.py#L146)
 
-## xero_point_calibration([serial_console_untouched=False](https://github.com/UedaTakeyuki/mh-z19/wiki/module#3-parameter-serial_console_untouched-for-the-functions-using-serial-port))
+## zero_point_calibration([serial_console_untouched=False](https://github.com/UedaTakeyuki/mh-z19/wiki/module#3-parameter-serial_console_untouched-for-the-functions-using-serial-port))
 The command 0x87 **Calibrate Span Point (ZERO)** on the Software Section on the [DataSheet](https://www.winsen-sensor.com/d/files/MH-Z19B.pdf).
 - [code](https://github.com/UedaTakeyuki/mh-z19/blob/master/pypi/mh_z19/__init__.py#L163)
 
