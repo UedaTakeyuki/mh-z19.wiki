@@ -72,8 +72,16 @@ In default, the default serial port on the Raspberry Pi is occupied by the **ser
 If you are using the serial port, or you've stopped the serial console by yourself, the temporal stopping of the serial console is meaningless or harmful in some cases. In these case, set this param as ``true``.
 
 # 4. Serial device used to communicate with sensor module
+## default
 In default, serial device selected automatically as follows:
 
 - ``/dev/serial0`` if exist
 - or else 
   - ``/dev/ttyS0`` in case RPi model is ``3 Model B``, ``4 Model B`` or "Zero W" 
+  - or else ``/dev/ttyAMA0``
+
+-[code](https://github.com/UedaTakeyuki/mh-z19/blob/master/pypi/mh_z19/__init__.py#L27)
+
+## set_serialdevice(device)
+Set serial device file passed by parameter to use. Parameter ``device`` is a string of full path device file name like ``/dev/ttyAMA0``.
+-[code](https://github.com/UedaTakeyuki/mh-z19/blob/master/pypi/mh_z19/__init__.py#L53)
