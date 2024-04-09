@@ -84,4 +84,5 @@ In default, serial device selected automatically as follows:
 
 ## set_serialdevice(device)
 Set serial device file passed by parameter to use. Parameter ``device`` is a string of full path device file name like ``/dev/ttyAMA0``.
+
 -[code](https://github.com/UedaTakeyuki/mh-z19/blob/master/pypi/mh_z19/__init__.py#L53)
