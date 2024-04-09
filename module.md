@@ -71,3 +71,9 @@ In default, the default serial port on the Raspberry Pi is occupied by the **ser
 
 If you are using the serial port, or you've stopped the serial console by yourself, the temporal stopping of the serial console is meaningless or harmful in some cases. In these case, set this param as ``true``.
 
+# 4. Serial device used to communicate with sensor module
+In default, serial device selected automatically as follows:
+
+- ``/dev/serial0`` if exist
+- or else 
+  - ``/dev/ttyS0`` in case RPi model is ``3 Model B``, ``4 Model B`` or "Zero W" 
