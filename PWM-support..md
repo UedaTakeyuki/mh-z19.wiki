@@ -128,3 +128,6 @@ def read_from_pwm(gpio=12, range=5000):
 ## cons
 - **Slow**, in about 1 second necessary to get data.
 - **Low resolution** 
+
+# Changed gpio library from RPi.GPIO to gpiozero
+Since version 3.1.5, using gpio library has changed from the [RPi.GPIO](https://sourceforge.net/p/raspberry-gpio-python/wiki/Examples/) to the [gpiozero](https://gpiozero.readthedocs.io/en/latest/) because of an issue report [#53](https://github.com/UedaTakeyuki/mh-z19/issues/53) which reports that RPi.GPIO is not working on the RPi 5.
