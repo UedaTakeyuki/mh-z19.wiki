@@ -133,3 +133,5 @@ def read_from_pwm(gpio=12, range=5000):
 Since version 3.1.5, using gpio library has changed from the [RPi.GPIO](https://sourceforge.net/p/raspberry-gpio-python/wiki/Examples/) to the [gpiozero](https://gpiozero.readthedocs.io/en/latest/) because of an issue report [#53](https://github.com/UedaTakeyuki/mh-z19/issues/53) which reports that RPi.GPIO is not working on the RPi 5.
 
 gpiozero's API is quite different from that of other gpio libraries; it is not for reading whether a specific GPIO is turned on or off, or waiting for it to rise or fall, instead gpiozero has many classes for specific devices like LED, Motion Sensor, and so on, and has many hi level functionalities to handle these devices. For that reason, at first I was confused as to how to migrate from RPi.GPIO to gpiozero.
+
+Fortunately, I was able to find the document of the [Migrating from RPi.GPIO](https://gpiozero.readthedocs.io/en/latest/migrating_from_rpigpio.html) right away, but I saw soon that it was a quirky article that said, "When you used RPi.GPIO to read values, use Button class after migrating to gpiozero." 
